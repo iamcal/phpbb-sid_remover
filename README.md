@@ -37,6 +37,9 @@ The catch: a guest with cookies blocked no longer keeps a session from one page 
 
 Copy the files to `ext/iamcal/sid_remover/` in your phpBB directory, then enable "SID Remover"
 in ACP > Customise > Extensions, or run `php bin/phpbbcli.php extension:enable iamcal/sid_remover`.
+From the command line, run `php bin/phpbbcli.php cache:purge` afterwards too (as the user PHP runs
+as): `extension:enable` doesn't always rebuild the cached container the web pages use, so the
+extension may not take effect until you do.
 
 If two phpBB installs share one database, copy the files into both before enabling it: the list
 of enabled extensions is stored in the database.
