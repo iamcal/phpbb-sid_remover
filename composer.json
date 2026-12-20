@@ -1,0 +1,31 @@
+{
+	"name": "iamcal/sid_remover",
+	"type": "phpbb-extension",
+	"description": "Stops phpBB adding session IDs (sid=) to links for guests and bots, so cookieless crawlers don't see endless new URLs.",
+	"homepage": "https://github.com/iamcal/phpbb-sid_remover",
+	"version": "1.0.0",
+	"time": "2026-12-20",
+	"license": "GPL-2.0-only",
+	"authors": [
+		{
+			"name": "Cal Henderson",
+			"homepage": "https://github.com/iamcal",
+			"role": "Maintainer"
+		},
+		{
+			"name": "d1g1t",
+			"homepage": "https://github.com/d1g1t/phpbb-sid_remover",
+			"role": "Original author"
+		}
+	],
+	"require": {
+		"php": ">=7.1.3",
+		"composer/installers": "~1.0"
+	},
+	"extra": {
+		"display-name": "SID Remover",
+		"soft-require": {
+			"phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
+		}
+	}
+}

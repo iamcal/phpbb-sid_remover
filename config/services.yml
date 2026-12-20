@@ -1,0 +1,7 @@
+services:
+    iamcal.sid_remover.listener:
+        class: iamcal\sid_remover\event\main_listener
+        arguments:
+            - '@user'
+        tags:
+            - { name: event.listener }
